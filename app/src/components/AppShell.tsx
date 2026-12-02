@@ -70,7 +70,7 @@ const NAV = [
 ] as const;
 
 export function AppShell() {
-  const { status } = useAuth();
+  const { status, setUserId } = useAuth();
   const pathname = useRouterState({ select: (s) => s.location.pathname });
   const focus = /\/learn\/?$/.test(pathname); // player gets the whole screen
   const { user } = useAuth();
@@ -89,6 +89,7 @@ export function AppShell() {
       console.warn("API returned invalid userId", data);
       // return <PageSpinner label="Error" />;
     }
+    setUserId(data?.data?.userId);
   }
 
   useEffect(() => {
