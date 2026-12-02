@@ -8,7 +8,7 @@ import {
 } from "@tanstack/react-router";
 import {
   BookOpen,
-  FilePlus2,
+  // FilePlus2,
   GraduationCap,
   LayoutDashboard,
   LogOut,
