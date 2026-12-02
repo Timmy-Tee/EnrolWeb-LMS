@@ -1,7 +1,7 @@
 // Shapes mirror the API models (api/models/*.js) and controller responses exactly.
 
 export const DEPARTMENTS = [
-  "Customer Success & Support",
+  "Support",
   "Technology / Digital Platforms",
   "Growth - Sales",
   "Growth - Commercial Operations",

@@ -17,7 +17,7 @@ const CourseSchema = new mongoose.Schema({
   department: {
     type: String,
     enum: [
-      "Customer Success & Support",
+      "Support",
       "Technology / Digital Platforms",
       "Growth - Sales",
       "Growth - Commercial Operations",
